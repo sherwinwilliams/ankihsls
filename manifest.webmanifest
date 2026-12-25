@@ -1,0 +1,12 @@
+{
+  "name": "Anki HSLS — Flashcards & Spaced Repetition",
+  "short_name": "Anki HSLS",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111113",
+  "theme_color": "#c93842",
+  "icons": [{ "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
+
