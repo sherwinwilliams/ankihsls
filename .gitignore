@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+!*.env.example
+*.apkg
+*.colpkg
+*.anki2
+*.anki21*
+*.sqlite
+*.db
+backups/
+
